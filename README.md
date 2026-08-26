@@ -1,6 +1,6 @@
 # First PR Practice
 
-This repositroy contains a tiny calculator utility used to practice
+This repository contains a tiny calculator utility used to practice
 opening pull requests on GitHub.
 
 ## Usage
